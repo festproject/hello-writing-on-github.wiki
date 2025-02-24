@@ -1,3 +1,3 @@
 # Contents
 
-:grinning_face:
+:grinning:
